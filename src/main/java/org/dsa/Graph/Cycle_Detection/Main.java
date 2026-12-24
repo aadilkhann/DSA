@@ -1,4 +1,4 @@
-package org.dsa;
+package org.dsa.Graph.Cycle_Detection;
 import java.util.*;
 
 public class Main {
